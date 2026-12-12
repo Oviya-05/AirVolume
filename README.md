@@ -172,9 +172,9 @@ Measured on the development laptop with the built-in FPS logger (webcam 640x480,
 
 | Metric | Result |
 | :--- | :--- |
-| Average FPS over a session | about 29.5 |
-| Typical FPS while running | 27-31 |
-| Occasional dips | 11-14 FPS |
+| Average FPS over a session | about 28 |
+| Typical FPS while running | 25-29 |
+| Occasional dips | down to about 12 |
 | FPS of the first version (before optimization) | about 15 |
 
 Results depend on the laptop, lighting, and number of hands in view.
