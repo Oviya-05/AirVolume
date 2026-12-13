@@ -1,5 +1,0 @@
-mediapipe==0.10.21
-numpy<2
-kivy>=2.3.0
-pycaw
-comtypes
